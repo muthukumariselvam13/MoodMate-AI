@@ -381,7 +381,8 @@ function App() {
         <li><strong>React.js:</strong> To create the user interface.</li>
         <li><strong>JavaScript:</strong> To add interactive features.</li>
         <li><strong>CSS:</strong> To design and style the application.</li>
-        <li><strong>Python:</strong> For backend processing.</li>
+        <li><strong>Node.js:</strong> For backend processing.</li>
+        <li><strong>Express.js:</strong> To create backend APIs.</li>
         <li><strong>Machine Learning:</strong> To identify emotions from text.</li>
       </ul>
     </div>
