@@ -73,7 +73,7 @@ function App() {
     setMotivation('')
 
     try {
-      const response = await fetch('http://localhost:5000/analyze', {
+      const response = await fetch('https://moodmate-ai-ad1r.onrender.com/analyze', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'
