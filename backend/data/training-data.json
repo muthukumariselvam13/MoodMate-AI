@@ -1,0 +1,25 @@
+[
+  {"text": "I am very happy today", "mood": "Happy"},
+  {"text": "I love spending time with my friends", "mood": "Happy"},
+  {"text": "I got a wonderful gift", "mood": "Happy"},
+  {"text": "Today is the best day of my life", "mood": "Happy"},
+  {"text": "I feel excited about my success", "mood": "Happy"},
+
+  {"text": "I feel very sad today", "mood": "Sad"},
+  {"text": "I miss my best friend", "mood": "Sad"},
+  {"text": "I am feeling lonely", "mood": "Sad"},
+  {"text": "Nothing is going well for me", "mood": "Sad"},
+  {"text": "I cried because I was disappointed", "mood": "Sad"},
+
+  {"text": "I am very angry right now", "mood": "Angry"},
+  {"text": "I hate being treated unfairly", "mood": "Angry"},
+  {"text": "This situation makes me furious", "mood": "Angry"},
+  {"text": "I am frustrated with this problem", "mood": "Angry"},
+  {"text": "Stop disturbing me", "mood": "Angry"},
+
+  {"text": "I am going to college today", "mood": "Neutral"},
+  {"text": "The meeting starts at ten o'clock", "mood": "Neutral"},
+  {"text": "I completed my homework", "mood": "Neutral"},
+  {"text": "The bus arrived at the station", "mood": "Neutral"},
+  {"text": "I am reading a book", "mood": "Neutral"}
+]
