@@ -22,4 +22,29 @@
   {"text": "I completed my homework", "mood": "Neutral"},
   {"text": "The bus arrived at the station", "mood": "Neutral"},
   {"text": "I am reading a book", "mood": "Neutral"}
+  ,
+  {"text": "Someone broke my favourite headphones", "mood": "Sad"},
+  {"text": "I lost something very important to me", "mood": "Sad"},
+  {"text": "I feel disappointed with my exam results", "mood": "Sad"},
+  {"text": "My plans got cancelled and I feel upset", "mood": "Sad"},
+  {"text": "I am worried about my future", "mood": "Sad"},
+
+  {"text": "I am frustrated because my computer stopped working", "mood": "Angry"},
+  {"text": "He damaged my favourite book", "mood": "Angry"},
+  {"text": "I am annoyed by this repeated problem", "mood": "Angry"},
+  {"text": "This unfair decision makes me angry", "mood": "Angry"},
+  {"text": "I cannot tolerate this disturbance", "mood": "Angry"},
+
+  {"text": "I received a surprise birthday gift", "mood": "Happy"},
+  {"text": "I enjoyed a wonderful day with my family", "mood": "Happy"},
+  {"text": "I successfully completed my project", "mood": "Happy"},
+  {"text": "My friend made me smile today", "mood": "Happy"},
+  {"text": "I am excited about my new journey", "mood": "Happy"},
+
+  {"text": "I went to the library this morning", "mood": "Neutral"},
+  {"text": "My class starts at nine o'clock", "mood": "Neutral"},
+  {"text": "I bought a notebook from the shop", "mood": "Neutral"},
+  {"text": "The teacher explained the lesson", "mood": "Neutral"},
+  {"text": "I completed my daily tasks", "mood": "Neutral"}
+
 ]

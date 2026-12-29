@@ -1,4 +1,3 @@
-
 const fs = require('fs');
 const path = require('path');
 
@@ -32,36 +31,55 @@ trainingData.forEach((item) => {
 
     words.forEach((word) => {
         vocabulary.add(word);
+
         moods[mood].words[word] =
             (moods[mood].words[word] || 0) + 1;
+
         moods[mood].totalWords++;
     });
 });
 
 // Predict emotion using Naive Bayes
 function predictMood(sentence) {
+
+    // Check exact training sentence
+    const exactMatch = trainingData.find(
+        (item) =>
+            item.text.trim().toLowerCase() ===
+            sentence.trim().toLowerCase()
+    );
+
+    if (exactMatch) {
+        return exactMatch.mood;
+    }
+
+    // Tokenize input sentence
     const words = tokenize(sentence);
+
     const totalSentences = trainingData.length;
-    const totalWords = vocabulary.size;
+    const vocabularySize = vocabulary.size;
 
     let bestMood = 'Neutral';
     let highestScore = -Infinity;
 
+    // Calculate probability for each mood
     for (const mood in moods) {
+
         const model = moods[mood];
 
-        let score = Math.log(model.count / totalSentences);
+        let score = Math.log(
+            model.count / totalSentences
+        );
 
         words.forEach((word) => {
-            if (vocabulary.has(word)) {
-                const wordCount = model.words[word] || 0;
 
-                const probability =
-                    (wordCount + 1) /
-                    (model.totalWords + totalWords);
+            const wordCount = model.words[word] || 0;
 
-                score += Math.log(probability);
-            }
+            const probability =
+                (wordCount + 1) /
+                (model.totalWords + vocabularySize);
+
+            score += Math.log(probability);
         });
 
         if (score > highestScore) {
@@ -73,4 +91,5 @@ function predictMood(sentence) {
     return bestMood;
 }
 
+// Export prediction function
 module.exports = { predictMood };

@@ -27,6 +27,7 @@ app.post('/analyze', (req, res) => {
 
     try {
         const mood = predictMood(text);
+        console.log("Input:", text, "| Predicted mood:", mood);
 
         res.json({
             mood: mood
